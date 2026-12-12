@@ -1,17 +1,17 @@
-# endcord-image-sixel
-An extension for [endcord](https://github.com/sparklost/endcord) discord TUI client, that adds drawing custom discord emoji and profile pictures using sixel protocol.  
+# donacord-image-sixel
+An extension for [donacord](https://github.com/sparklost/donacord) discord TUI client, that adds drawing custom discord emoji and profile pictures using sixel protocol.  
 If running in tmux, dont forget to set `allow-passthrough`.  
-Also check out kitty image protocol extension: [endcord-image-kitty](https://github.com/sparklost/endcord-image-kitty).
+Also check out kitty image protocol extension: [donacord-image-kitty](https://github.com/sparklost/donacord-image-kitty).
 
 ## Installing
-See [official extensions documentation](https://github.com/sparklost/endcord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
+See [official extensions documentation](https://github.com/sparklost/donacord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
 Available options:
-- Git clone into `Extensions` directory located in endcord config directory.
-- Run `endcord -i https://github.com/sparklost/endcord-image-sixel`
-- Or use endcord client-side command `install_extension sparklost/endcord-image-sixel`
+- Git clone into `Extensions` directory located in donacord config directory.
+- Run `donacord -i https://github.com/sparklost/donacord-image-sixel`
+- Or use donacord client-side command `install_extension sparklost/donacord-image-sixel`
 
 ## Configuration
-All extension options are under `[main]` section in endcord config. This extension options are always prefixed with `ext_image_sixel_`.  
+All extension options are under `[main]` section in donacord config. This extension options are always prefixed with `ext_image_sixel_`.  
 Note that many options can significantly impact RAM and CPU usage.
 
 ### Settings options
@@ -28,13 +28,13 @@ Note that many options can significantly impact RAM and CPU usage.
     How many colors to use for drawing individual profile pictures. Maximum is 256. More critical than for emoji.  
     Higher values may cause lag and flickering when there are many pictures. Lower values will reduce picture quality.
 - `ext_image_sixel_pfp_round = True`  
-    Convert profile pictures to circular shape. Needs either endcord full or medium, or imagemagick or graphicsmagick installed.  
-    After toggling this, delete `pfp-small` directory in endcord cache to apply this option.
+    Convert profile pictures to circular shape. Needs either donacord full or medium, or imagemagick or graphicsmagick installed.  
+    After toggling this, delete `pfp-small` directory in donacord cache to apply this option.
 - `ext_image_sixel_pfp_antialias = True`  
     Antialias circle edge if `ext_image_sixel_pfp_round` is `True`.  
-    After toggling this, delete `pfp-small` directory in endcord cache to apply this option.
+    After toggling this, delete `pfp-small` directory in donacord cache to apply this option.
 - `ext_image_sixel_pfp_format_message_shift = [0, 5]`  
-    Insert spaces to `format_message` from endcord them config (also to `format_message_color`) to make space for pfp image.  
+    Insert spaces to `format_message` from donacord them config (also to `format_message_color`) to make space for pfp image.  
     Leave like this if you did not change `format_message` in theme.  
     Image is 4x2 cells large and always drawn at x=0 relative to chat left edge, and y=0 relative to message base line.  
     If message base is not in 2 lines (no `\n` in `format_message`), then image is drawn smaller: 2x1 cells.  
@@ -63,6 +63,6 @@ Note that many options can significantly impact RAM and CPU usage.
 ## Disclaimer
 > [!WARNING]
 > Using third-party client is against Discord's Terms of Service and may cause your account to be banned!  
-> **Use endcord and/or this extension at your own risk!**  
+> **Use donacord and/or this extension at your own risk!**  
 > If this extension is modified, it may be used for harmful or unintended purposes.  
 > **The developer is not responsible for any misuse or for actions taken by users.**  

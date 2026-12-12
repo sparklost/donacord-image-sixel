@@ -6,18 +6,18 @@ import re
 import sys
 import threading
 
-from endcord import formatter, peripherals, terminal_utils, tui, utils
+from donacord import formatter, peripherals, terminal_utils, tui, utils
 
 EXT_NAME = "Image Sixel"
-EXT_VERSION = "0.2.0"
-EXT_ENDCORD_VERSION = "1.6.0"
+EXT_VERSION = "0.2.1"
+EXT_DONACORD_VERSION = "1.6.0"
 EXT_DESCRIPTION = "An extension that adds drawing discord emoji, profile pictures and inline images using sixel protocol"
-EXT_SOURCE = "https://github.com/sparklost/endcord-image-sixel"
+EXT_SOURCE = "https://github.com/sparklost/donacord-image-sixel"
 
 try:
     from PIL import Image as pil_image
 except ImportError:
-    assert True, "This extension works only with endcord level MEDIUM or higher"
+    assert True, "This extension works only with donacord level MEDIUM or higher"
 
 SIXEL_HEADER = re.compile(rb'(\x1bP0;1;0q"1;1;\d+;)(\d+)((?:#\d+;2;\d+;\d+;\d+)+)')
 IMAGE_SIZES = [16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 254]
